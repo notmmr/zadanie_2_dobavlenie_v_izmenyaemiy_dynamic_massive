@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zadanie_2_dobavlenie_v_izmenyaemiy_dynamic_massive/zadanie_2_dobavlenie_v_izmenyaemiy_dynamic_massive.vcxproj" />
+</Solution>
